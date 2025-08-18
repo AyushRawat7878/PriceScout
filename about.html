@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - PriceScout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <style>
+    .animated-gradient {
+      background: linear-gradient(135deg, #eef2ff, #f5f3ff, #eff6ff);
+      background-size: 180% 180%;
+      animation: gradientShift 12s ease infinite;
+    }
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .floaty { animation: floaty 4s ease-in-out infinite; }
+    @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    #scrollProgress { position: fixed; top: 0; left: 0; height: 4px; width: 0; z-index: 60; background: linear-gradient(90deg, #fb923c, #3b82f6); box-shadow: 0 0 8px rgba(59,130,246,.5); }
+  </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+  <div id="scrollProgress"></div>
+
+  <!-- Header -->
+  <header id="siteHeader" class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b-2 border-orange-500 transition-all duration-300">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between py-4">
+        <a href="Homepage.html" class="border-2 border-orange-500 px-4 py-2 inline-block">
+          <span class="text-2xl font-bold text-gray-800">PriceScout</span>
+        </a>
+
+        <button id="menuBtn" class="lg:hidden p-2 rounded-md hover:bg-gray-100" aria-label="Open Menu">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+
+        <nav id="mainNav" class="hidden lg:flex items-center gap-6">
+          <a href="Homepage.html" class="text-gray-700 hover:text-orange-500">Home</a>
+          <a href="about.html" class="border-2 border-orange-500 px-3 py-1 text-gray-800 font-medium rounded hover:bg-orange-50">About</a>
+          <a href="contact.html" class="text-gray-700 hover:text-orange-500">Contact</a>
+          <a href="privacy-policy.html" class="text-gray-700 hover:text-orange-500">Privacy Policy</a>
+          <a href="more.html" class="text-gray-700 hover:text-orange-500">More</a>
+          <div class="flex items-center gap-2 ml-2">
+            <i class="fas fa-shopping-cart text-gray-800"></i>
+            <span class="text-gray-800">0</span>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Mobile menu -->
+      <nav id="mobileNav" class="hidden flex-col gap-3 pb-4 lg:hidden">
+        <a href="Homepage.html" class="px-2 py-1 rounded hover:bg-orange-50">Home</a>
+        <a href="about.html" class="px-2 py-1 rounded hover:bg-orange-50">About</a>
+        <a href="contact.html" class="px-2 py-1 rounded hover:bg-orange-50">Contact</a>
+        <a href="privacy-policy.html" class="px-2 py-1 rounded hover:bg-orange-50">Privacy Policy</a>
+        <a href="more.html" class="px-2 py-1 rounded hover:bg-orange-50">More</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="py-20 animated-gradient">
+      <div class="container mx-auto px-4 text-center">
+        <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 mb-6" data-aos="fade-up">
+          About PriceScout
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-700 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+          Empowering smart shopping decisions through innovative price comparison technology
+        </p>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="py-20 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div data-aos="fade-right">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Our Mission</h2>
+            <p class="text-lg text-gray-700 leading-relaxed mb-6">
+              At PriceScout, we believe that every consumer deserves access to transparent pricing information. 
+              Our mission is to democratize price discovery, making it easier for people to make informed purchasing 
+              decisions and save money on their everyday purchases.
+            </p>
+            <p class="text-lg text-gray-700 leading-relaxed">
+              We're committed to providing accurate, real-time price data from trusted retailers, helping you 
+              find the best deals without the hassle of visiting multiple websites.
+            </p>
+          </div>
+          <div class="relative" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&auto=format&fit=crop&q=60" 
+                 alt="Team collaboration" 
+                 class="w-full h-96 object-cover rounded-2xl shadow-xl" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-20 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 text-center mb-16" data-aos="fade-up">
+          Our Core Values
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up">
+            <div class="text-4xl text-blue-600 mb-4">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Trust & Transparency</h3>
+            <p class="text-gray-700">
+              We believe in complete transparency. Every price, every deal, and every recommendation 
+              is based on real data from verified sources.
+            </p>
+          </div>
+          
+          <div class="bg-white p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="100">
+            <div class="text-4xl text-blue-600 mb-4">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">User-First Approach</h3>
+            <p class="text-gray-700">
+              Our users are at the heart of everything we do. We continuously improve our platform 
+              based on your feedback and needs.
+            </p>
+          </div>
+          
+          <div class="bg-white p-8 rounded-2xl shadow-lg text-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="text-4xl text-blue-600 mb-4">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">Innovation</h3>
+            <p class="text-gray-700">
+              We're constantly exploring new technologies and methods to provide you with the most 
+              accurate and useful price comparison tools.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 text-center mb-16" data-aos="fade-up">
+          Meet Our Team
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center" data-aos="fade-up">
+            <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&q=60" 
+                   alt="Team member" 
+                   class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">John Smith</h3>
+            <p class="text-gray-600">CEO & Founder</p>
+          </div>
+          
+          <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+            <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&auto=format&fit=crop&q=60" 
+                   alt="Team member" 
+                   class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">Sarah Johnson</h3>
+            <p class="text-gray-600">CTO</p>
+          </div>
+          
+          <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=60" 
+                   alt="Team member" 
+                   class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">Mike Chen</h3>
+            <p class="text-gray-600">Head of Product</p>
+          </div>
+          
+          <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+            <div class="w-32 h-32 mx-auto mb-4 rounded-full overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop&q=60" 
+                   alt="Team member" 
+                   class="w-full h-full object-cover" />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-2">Emily Davis</h3>
+            <p class="text-gray-600">Head of Marketing</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-blue-600 text-white">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+          <div data-aos="fade-up">
+            <div class="text-4xl md:text-5xl font-bold mb-2">1M+</div>
+            <p class="text-blue-100">Happy Users</p>
+          </div>
+          <div data-aos="fade-up" data-aos-delay="100">
+            <div class="text-4xl md:text-5xl font-bold mb-2">500+</div>
+            <p class="text-blue-100">Partner Stores</p>
+          </div>
+          <div data-aos="fade-up" data-aos-delay="200">
+            <div class="text-4xl md:text-5xl font-bold mb-2">₹50M+</div>
+            <p class="text-blue-100">Money Saved</p>
+          </div>
+          <div data-aos="fade-up" data-aos-delay="300">
+            <div class="text-4xl md:text-5xl font-bold mb-2">24/7</div>
+            <p class="text-blue-100">Support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-16">
+    <div class="container mx-auto px-4 text-center">
+      <p class="text-gray-400">© 2035 by PriceScout. All rights reserved.</p>
+      <div class="mt-4">
+        <a href="Homepage.html" class="text-gray-400 hover:text-white mx-2">Home</a>
+        <a href="about.html" class="text-gray-400 hover:text-white mx-2">About</a>
+        <a href="contact.html" class="text-gray-400 hover:text-white mx-2">Contact</a>
+        <a href="privacy-policy.html" class="text-gray-400 hover:text-white mx-2">Privacy Policy</a>
+        <a href="more.html" class="text-gray-400 hover:text-white mx-2">More</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 800, offset: 80 });
+    
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn?.addEventListener('click', () => {
+      mobileNav.classList.toggle('hidden');
+    });
+
+    // Scroll progress
+    const progress = document.getElementById('scrollProgress');
+    const onScroll = () => {
+      const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const percent = Math.min(100, (scrollTop / height) * 100);
+      progress.style.width = percent + '%';
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+</body>
+</html>
